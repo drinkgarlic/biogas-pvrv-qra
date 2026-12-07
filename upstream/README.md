@@ -1,6 +1,6 @@
 # upstream/
 
-Pinned copy of what this repository needs from [biogas-pvrv-BN](https://github.com/drinkgarlic/biogas-pvrv-BN), taken at commit `30315d9` (BN v4.3: input series from the 1-s model itself, per Case; v4.2 `078a62c`: flare demanded at the full holder; v4.1 `c2209c9`: p_pv_fouled 0.1, NOG-070 p_pv_stuck and beta_pv; `pv_bn.py` only changed since `9e93b4a`).
+Pinned copy of what this repository needs from [biogas-pvrv-BN](https://github.com/drinkgarlic/biogas-pvrv-BN), taken at BN v4.3 (input series from the 1-s model itself, per Case; v4.2: flare demanded at the full holder; v4.1: p_pv_fouled 0.1, NOG-070 p_pv_stuck and beta_pv; only `pv_bn.py` has changed since the first copy).
 
 | Path | Origin in biogas-pvrv-BN | Used by |
 |---|---|---|
@@ -10,4 +10,4 @@ Pinned copy of what this repository needs from [biogas-pvrv-BN](https://github.c
 | `pressure_model_results/summary_stop.csv` | `results/pressure_model/` | R2 statistics |
 | `pressure_model_results/episodes_R1_f100.csv` | 1-s on/off runs, flare start 100 % | R1 chattering-episode statistics |
 
-To move to a newer version of the network, copy the files again and note the new commit here.
+To move to a newer version of the network, copy the files again and note the new version here.

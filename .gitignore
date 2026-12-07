@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+dynamic_qra/out/
+dynamic_qra/fig/
+external/
+*.log
+report_figs/out/
